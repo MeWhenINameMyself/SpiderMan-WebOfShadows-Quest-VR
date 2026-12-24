@@ -86,7 +86,7 @@ The full credits and licences come with the release.
 ## More of my VR ports
 
 [The Amazing Spider-Man 2](https://github.com/MeWhenINameMyself/AmazingSpiderMan2-Quest-VR) ·
-[Spider-Man 2](https://github.com/MeWhenINameMyself/SpiderMan2-Quest-VR) ·
+[Halo: Combat Evolved](https://github.com/MeWhenINameMyself/HaloCE-DecompRemix-VR-PC-Android) ·
 [Silent Hill 3](https://github.com/MeWhenINameMyself/SilentHill3-Quest-VR) ·
 [Jak and Daxter](https://github.com/MeWhenINameMyself/JakAndDaxter-Quest-VR) ·
 [Ratchet & Clank](https://github.com/MeWhenINameMyself/RatchetAndClank-Quest-VR)
