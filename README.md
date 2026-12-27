@@ -10,9 +10,9 @@
 <sub>An unofficial VR port of <i>Spider-Man: Web of Shadows</i> (2008) · free · made by a fan</sub></p>
 
 > [!IMPORTANT]
-> **There is nothing to download yet.** The port is being built and tested. The first release will bring the Quest
-> version, the PCVR version and the port's full source code to this page, all on the same day.
-> Press **Watch → Custom → Releases** at the top to hear about it.
+> **The first test version is here: [0.1.0, pre-release](../../releases).** It has been tested on a PC with a simulated
+> headset only, not yet on a real one. Expect faults, and please send a report: the release page says how.
+> The polished version and the port's full source code follow with the full release.
 
 <table>
 <tr>
@@ -71,9 +71,9 @@ This list is the goal, not a promise for a date. What made it in will be written
 
 ## Questions
 
-**When?** When it plays well from start to finish. There is no date yet.<br>
-**Where is the source?** It comes with the first release, on this page.<br>
-**Can I help?** Ideas are welcome in [Issues](../../issues). Testing starts once there is something to test.
+**When is the full release?** When it plays well from start to finish. There is no date yet. A test version is out now.<br>
+**Where is the source?** It comes with the full release, on this page.<br>
+**Can I help?** Ideas are welcome in [Issues](../../issues). So are reports from the test version.
 
 ## Standing on
 
@@ -81,7 +81,7 @@ This list is the goal, not a promise for a date. What made it in will be written
 - The **ReXGlue SDK**, which goes back to the **Xenia** project, and **Rien Gupta** and **goliath-tilers** for the base of the renderer.
 - **Shaba Games**, **Treyarch** and **Activision**, who made the game.
 
-The full credits and licences come with the release.
+The full credits and licences are inside both downloads.
 
 ## More of my VR ports
 

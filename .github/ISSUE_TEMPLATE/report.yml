@@ -1,0 +1,22 @@
+name: Something is wrong
+description: A crash, a black screen, slow speed, or anything that looks or feels off
+title: "[report] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: headset
+    attributes:
+      label: Which version and headset?
+      options: [Quest 3, Quest 3S, Quest 2, Quest Pro, PCVR with SteamVR, PCVR with Meta Link, PCVR with Virtual Desktop, Another PC headset]
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what were you doing?
+      description: "Hold Menu and press A in the headset when you see it: that marks the moment in the log."
+    validations: {required: true}
+  - type: textarea
+    id: file
+    attributes:
+      label: Your report file
+      description: "In the launcher: Logs, choose what went wrong, SAVE REPORT. Drag that file (Download / WoS VR) into this box."
