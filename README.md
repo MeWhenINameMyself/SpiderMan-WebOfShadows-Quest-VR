@@ -10,9 +10,14 @@
 <sub>An unofficial VR port of <i>Spider-Man: Web of Shadows</i> (2008) · free · made by a fan</sub></p>
 
 > [!IMPORTANT]
-> **The first test version is here: [0.1.0, pre-release](../../releases).** It has been tested on a PC with a simulated
-> headset only, not yet on a real one. Expect faults, and please send a report: the release page says how.
+> **Get the newest version here: [latest release](../../releases/latest).** From 0.1.1 on the launcher finds new versions and
+> installs them when you say so. You have 0.1.0? Install the new one over it by hand once, without removing the old one.
+> It is an early version: expect faults, and please send a report. The release page says how.
 > The polished version and the port's full source code follow with the full release.
+
+> [!CAUTION]
+> **Quest without a PC: not recommended yet.** The first version ran badly there. 0.1.1 gives the headset far less to do, but
+> its speed is still being worked on and has not been measured on a real Quest. PCVR is not affected by this.
 
 <table>
 <tr>
