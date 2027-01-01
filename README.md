@@ -15,9 +15,9 @@
 > It is an early version: expect faults, and please send a report. The release page says how.
 > The polished version and the port's full source code follow with the full release.
 
-> [!CAUTION]
-> **Quest without a PC: not recommended yet.** The first version ran badly there. 0.1.1 gives the headset far less to do, but
-> its speed is still being worked on and has not been measured on a real Quest. PCVR is not affected by this.
+> [!NOTE]
+> **Quest without a PC: playable since 0.1.6.** It should be a lot more stable now: Space Warp stays on and no longer shakes.
+> If it still stutters or stops for you, please send a report. PCVR is a separate build and keeps its full picture.
 
 <table>
 <tr>
